@@ -40,7 +40,7 @@
   Setup & Run
 
     1 # 1. Clone the repository
-    2 git clone <your-repo-link>
+    2 git clone <https://github.com/potpot46/project---Coral.git>
     3 cd StellarX-Workshop-PUP-May-2026-main
     4
     5 # 2. Install dependencies
